@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=400&fit=crop",
+    "title": "Pro Photo Editor",
+    "companyName": "CreativePixels",
+    "description": "A professional-grade photo editing suite featuring AI-powered background removal, advanced color grading, and a vast library of filters for photographers.",
+    "size": 45,
+    "reviews": 12500,
+    "ratingAvg": 4.8,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 10000 }
+    ]
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1614850523296-d8c1af93d400?w=400&h=400&fit=crop",
+    "title": "Focus Timer",
+    "companyName": "ZenLabs",
+    "description": "Boost your productivity with a beautiful Pomodoro timer. Includes ambient sounds and detailed work-session analytics.",
+    "size": 12,
+    "reviews": 8400,
+    "ratingAvg": 4.5,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 6000 }
+    ]
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=400&h=400&fit=crop",
+    "title": "FitTrack",
+    "companyName": "ActiveLife",
+    "description": "Your personal fitness companion. Track steps, monitor heart rate, and follow custom workout plans designed by elite trainers.",
+    "size": 68,
+    "reviews": 45000,
+    "ratingAvg": 4.2,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=400&fit=crop",
+    "title": "CryptoWallet",
+    "companyName": "BlockSecure",
+    "description": "Securely store, send, and receive digital assets. Supports over 500+ tokens with biometric security and hardware wallet integration.",
+    "size": 34,
+    "reviews": 21000,
+    "ratingAvg": 4.7,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1512428559083-a40113dbb955?w=400&h=400&fit=crop",
+    "title": "SkyMap Pro",
+    "companyName": "AstroTech",
+    "description": "Explore the night sky in real-time. Point your device at the stars to identify constellations, planets, and satellites using AR technology.",
+    "size": 120,
+    "reviews": 15600,
+    "ratingAvg": 4.9,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 14000 }
+    ]
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?w=400&h=400&fit=crop",
+    "title": "RecipeBox",
+    "companyName": "TastyBits",
+    "description": "Organize your favorite recipes and discover thousands more. Features smart grocery lists and voice-guided cooking mode.",
+    "size": 28,
+    "reviews": 12400,
+    "ratingAvg": 4.4,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=400&h=400&fit=crop",
+    "title": "TaskMaster",
+    "companyName": "SyncFlow",
+    "description": "The ultimate team collaboration tool. Manage projects, assign tasks, and track progress with real-time notifications and Gantt charts.",
+    "size": 52,
+    "reviews": 33000,
+    "ratingAvg": 4.6,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 20000 }
+    ]
+  },
+  {
+    "id": 8,
+    "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&h=400&fit=crop",
+    "title": "ZenMusic",
+    "companyName": "AuraAudio",
+    "description": "Unlimited high-fidelity music streaming. Curated playlists for every mood, with an advanced offline mode for listening anywhere.",
+    "size": 40,
+    "reviews": 67000,
+    "ratingAvg": 4.3,
+    "downloads": 25000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 35000 }
+    ]
+  },
+  {
+    "id": 9,
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400&h=400&fit=crop",
+    "title": "VPN Shield",
+    "companyName": "PrivacyGuard",
+    "description": "Fast and encrypted internet access. Protect your online identity and browse anonymously with our worldwide server network.",
+    "size": 22,
+    "reviews": 105000,
+    "ratingAvg": 4.8,
+    "downloads": 50000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "id": 10,
+    "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=400&h=400&fit=crop",
+    "title": "Smart Budget",
+    "companyName": "Finly",
+    "description": "Automated expense tracking and financial planning. Connect your accounts to see where your money goes and save for your goals.",
+    "size": 18,
+    "reviews": 12000,
+    "ratingAvg": 4.1,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "id": 11,
+    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=400&fit=crop",
+    "title": "CodeLearn",
+    "companyName": "DevAcademy",
+    "description": "Learn to code in Python, JS, and HTML with interactive lessons and a mobile IDE to practice on the go.",
+    "size": 55,
+    "reviews": 9800,
+    "ratingAvg": 4.6,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "id": 12,
+    "image": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&h=400&fit=crop",
+    "title": "LingoJump",
+    "companyName": "GlobalTongue",
+    "description": "Master a new language through bite-sized games and conversations with native speakers using our advanced speech recognition.",
+    "size": 75,
+    "reviews": 42000,
+    "ratingAvg": 4.7,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 7500 },
+      { "name": "5 star", "count": 30000 }
+    ]
+  },
+  {
+    "id": 13,
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&h=400&fit=crop",
+    "title": "NatureCam",
+    "companyName": "WildSnap",
+    "description": "Identify plants and animals instantly by taking a photo. Powered by a database of over 1 million species.",
+    "size": 39,
+    "reviews": 5600,
+    "ratingAvg": 4.0,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 2500 }
+    ]
+  },
+  {
+    "id": 14,
+    "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&h=400&fit=crop",
+    "title": "DreamJournal",
+    "companyName": "SleepCycle",
+    "description": "Record and analyze your dreams to uncover patterns in your subconscious. Includes a sleep phase tracker and lucid dreaming guide.",
+    "size": 15,
+    "reviews": 3200,
+    "ratingAvg": 4.5,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 2000 }
+    ]
+  },
+  {
+    "id": 15,
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=400&fit=crop",
+    "title": "FastWrite",
+    "companyName": "TypeFlow",
+    "description": "The minimalist distraction-free writing app for novelists and journalists. Syncs across all devices with markdown support.",
+    "size": 20,
+    "reviews": 7500,
+    "ratingAvg": 4.3,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 4000 }
+    ]
+  },
+  {
+    "id": 16,
+    "image": "https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?w=400&h=400&fit=crop",
+    "title": "ArchiPlan",
+    "companyName": "BuildStudio",
+    "description": "Design floor plans and 3D models of your home in minutes. Export designs for professional use or AR visualization.",
+    "size": 110,
+    "reviews": 12000,
+    "ratingAvg": 4.4,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 6000 }
+    ]
+  },
+  {
+    "id": 17,
+    "image": "https://images.unsplash.com/photo-1616469829581-73993eb86b02?w=400&h=400&fit=crop",
+    "title": "StockPulse",
+    "companyName": "WallStreetAI",
+    "description": "Real-time stock market data and AI-driven investment insights. Create personalized watchlists and receive instant price alerts.",
+    "size": 31,
+    "reviews": 55000,
+    "ratingAvg": 4.7,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "id": 18,
+    "image": "https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?w=400&h=400&fit=crop",
+    "title": "GameQuest",
+    "companyName": "PlayMatrix",
+    "description": "Discover indie games and track your gaming achievements across all platforms. Connect with friends and join gaming communities.",
+    "size": 47,
+    "reviews": 8900,
+    "ratingAvg": 4.2,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 4000 }
+    ]
+  },
+  {
+    "id": 19,
+    "image": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?w=400&h=400&fit=crop",
+    "title": "NotePlus",
+    "companyName": "InkSoft",
+    "description": "Advanced handwritten note-taking app optimized for stylus use. Convert handwriting to text and organize notes into digital notebooks.",
+    "size": 63,
+    "reviews": 11200,
+    "ratingAvg": 4.6,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 7000 }
+    ]
+  },
+  {
+    "id": 20,
+    "image": "https://images.unsplash.com/photo-1466632311177-03554483957d?w=400&h=400&fit=crop",
+    "title": "HealthyEats",
+    "companyName": "NutriPlan",
+    "description": "Personalized meal plans based on your dietary preferences and health goals. Includes a barcode scanner for easy calorie tracking.",
+    "size": 33,
+    "reviews": 14500,
+    "ratingAvg": 4.4,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "id": 21,
+    "image": "https://images.unsplash.com/photo-1534536281715-e28d76689b4d?w=400&h=400&fit=crop",
+    "title": "ConnectTalk",
+    "companyName": "VibeStream",
+    "description": "High-definition video calling and instant messaging with end-to-end encryption. Share large files and host webinars effortlessly.",
+    "size": 58,
+    "reviews": 250000,
+    "ratingAvg": 4.5,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 50000 },
+      { "name": "5 star", "count": 150000 }
+    ]
+  },
+  {
+    "id": 22,
+    "image": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&h=400&fit=crop",
+    "title": "CodeRun",
+    "companyName": "AlgorithmX",
+    "description": "Practice coding challenges and prepare for technical interviews with a collection of 500+ problems in various languages.",
+    "size": 42,
+    "reviews": 13400,
+    "ratingAvg": 4.8,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 10000 }
+    ]
+  },
+  {
+    "id": 23,
+    "image": "https://images.unsplash.com/photo-1612170153139-6f881ff067e0?w=400&h=400&fit=crop",
+    "title": "TravelBuddy",
+    "companyName": "NomadSystems",
+    "description": "Plan your next adventure with crowdsourced itineraries and local tips. Features an offline map and expense splitter for group trips.",
+    "size": 71,
+    "reviews": 17800,
+    "ratingAvg": 4.3,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "id": 24,
+    "image": "https://images.unsplash.com/photo-1593642532842-98d0fd5ebc1a?w=400&h=400&fit=crop",
+    "title": "CloudSync",
+    "companyName": "SkyStorage",
+    "description": "Securely backup your photos, documents, and videos. Features automatic syncing and folder sharing with granular permissions.",
+    "size": 25,
+    "reviews": 44000,
+    "ratingAvg": 4.6,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  },
+  {
+    "id": 25,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=400&fit=crop",
+    "title": "DesignDrop",
+    "companyName": "VectorHub",
+    "description": "A collaborative vector design tool for UI/UX designers. Create prototypes and share design systems with your team in real-time.",
+    "size": 88,
+    "reviews": 19500,
+    "ratingAvg": 4.7,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 12000 }
+    ]
+  }
+]
